@@ -1,0 +1,468 @@
+<!--<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+  </head>
+  <body>
+    <!doctype html>
+    <html lang="en">
+      <head>
+        <meta charset="UTF-8" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>Recruitment</title>
+        <style>
+          body {
+            font-family: Arial, Helvetica, sans-serif;
+            margin: 0;
+            padding: 0;
+            background: #f4f4f4;
+          }
+          /* Main Header - Matching your screenshot */
+          .main-header {
+            display: flex;
+            align-items: center;
+            background: #ffd700;
+            color: white;
+            margin: 0;
+            box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+          }
+          .left-part {
+            background: #070707;
+            color: rgb(249, 247, 247);
+            padding: 15px 25px;
+            font-weight: bold;
+            font-size: 22px;
+            text-align: center;
+            min-width: 380px;
+          }
+          .online {
+            color: #0e0e0e;
+            font-size: 30px;
+            background: #fcfbf9;
+            font-weight: bold;
+          }
+          .isoko {
+            color: rgb(249, 247, 247);
+            font-size: 25px;
+            background: #070707;
+            font-weight: bold;
+          }
+
+          .market {
+            color: rgb(249, 247, 247);
+            font-size: 30px;
+            background: #070707;
+            font-weight: bold;
+            padding-left: 10px;
+          }
+
+          .right-part {
+            background: #efdd17;
+            color: #d32f2f;
+            padding: 15px 30px;
+            font-size: 80px;
+            font-weight: bold;
+            flex: 1;
+            text-align: center;
+          }
+          .container {
+            max-width: 1200px;
+            margin: 20px auto;
+            background: white;
+            border: 2px solid #ffd700;
+            padding: 20px;
+          }
+          h1 {
+            color: #d32f2f;
+            text-align: center;
+          }
+          .subtitle {
+            text-align: center;
+            color: #333;
+            font-size: 18px;
+          }
+          .search-box {
+            width: 100%;
+            max-width: 600px;
+            padding: 12px;
+            margin: 20px auto;
+            display: block;
+            font-size: 17px;
+            border: 2px solid #ffd700;
+          }
+          table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 10px;
+          }
+          th,
+          td {
+            border: 1px solid #ccc;
+            padding: 12px;
+            text-align: left;
+          }
+          th {
+            background-color: #000;
+            color: #ffd700;
+          }
+          tr:nth-child(even) {
+            background-color: #f9f9f9;
+          }
+          .status-new {
+            color: #1976d2;
+            font-weight: bold;
+          }
+          .status-interview {
+            color: #ff8f00;
+            font-weight: bold;
+          }
+          .status-offer {
+            color: #388e3c;
+            font-weight: bold;
+          }
+          .status-hired {
+            color: #00796b;
+            font-weight: bold;
+          }
+
+          button {
+            background-color: #d32f2f;
+            color: white;
+            border: none;
+            padding: 8px 16px;
+            border-radius: 4px;
+            cursor: pointer;
+          }
+          button:hover {
+            background-color: #b71c1c;
+          }
+        </style>
+      </head>
+      <body>
+        
+        <div class="main-header">
+          <div class="left-part">
+            <div class="isoko">ISOKO</div>
+            <div class="online">ONLINE</div>
+            <div class="market">MARKET</div>
+          </div>
+          <div class="right-part">BuySellorRent.com</div>
+        </div>
+
+        <div class="container">
+          <h1>Job Applications Overview</h1>
+
+          <input
+            type="text"
+            id="search"
+            class="search-box"
+            placeholder="Search applicants..."
+            onkeyup="filterTable()"
+          />
+
+          <table id="applicantsTable">
+            <thead>
+              <tr>
+                <th>Full Name</th>
+                <th>District</th>
+                <th>Sector</th>
+                <th>Phone</th>
+                <th>Position Applied</th>
+                <th>Education</th>
+                <th>Experience</th>
+                <th>Email</th>
+                <th>Date of Birth</th>
+                <th>Stage</th>
+                <th>Applied Date</th>
+                <th>Action</th>
+              </tr>
+            </thead>
+            <tbody id="tableBody"></tbody>
+          </table>
+        </div>
+
+        <script>
+          function filterTable() {
+            let input = document.getElementById("search").value.toUpperCase();
+            let table = document.getElementById("applicantsTable");
+            let tr = table.getElementsByTagName("tr");
+            for (let i = 1; i < tr.length; i++) {
+              let rowText = tr[i].textContent.toUpperCase();
+              tr[i].style.display = rowText.indexOf(input) > -1 ? "" : "none";
+            }
+          }
+        </script>
+      </body>
+    </html>
+  </body>
+</html>-->
+
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Hiring Dashboard</title>
+    <!-- Add Bootstrap for styling -->
+    <link
+      href="https://maxcdn.bootstrapcdn.com/bootstrap/4.5.2/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <style>
+      /* Main Header - Matching your screenshot */
+      .main-header {
+        display: flex;
+        align-items: center;
+        background: #ffd700;
+        color: white;
+        margin: 0;
+        box-shadow: 0 2px 5px rgba(0, 0, 0, 0.2);
+     
+      }
+      .left-part {
+        background: #070707;
+        color: rgb(249, 247, 247);
+        padding: 15px 25px;
+        font-weight: bold;
+        font-size: 22px;
+        text-align: center;
+        min-width: 380px;
+       
+      }
+      .online {
+        color: #0e0e0e;
+        font-size: 30px;
+        background: #fcfbf9;
+        font-weight: bold;
+         
+      }
+      .isoko {
+        color: rgb(249, 247, 247);
+        font-size: 25px;
+        background: #070707;
+        font-weight: bold;
+          
+      }
+
+      .market {
+        color: rgb(249, 247, 247);
+        font-size: 30px;
+        background: #070707;
+        font-weight: bold;
+        padding-left: 10px;
+          
+      }
+
+      .right-part {
+        background: #efdd17;
+        color: #d32f2f;
+        padding: 15px 30px;
+        font-size: 40px;
+        font-weight: bold;
+        flex: 1;
+        text-align: center;
+      }
+      a {
+        size: 40px;
+      }
+      /* Responsive Styles */
+  @media (max-width: 992px) {
+    .left-part {
+      min-width: auto;
+      padding: 15px 15px;
+    }
+    
+    .online, .isoko, .market {
+      font-size: 24px;
+    }
+    
+    .right-part {
+      font-size: 70px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .left-part, .right-part {
+      min-width: auto;
+      padding: 15px 15px;
+    }
+    
+    .online, .isoko, .market {
+      font-size: 20px;
+    }
+    
+    .right-part {
+      font-size: 60px;
+    }
+  }
+
+  @media (max-width: 576px) {
+    .left-part, .right-part {
+      min-width: auto;
+      padding: 15px 15px;
+    }
+    
+    .online, .isoko, .market {
+      font-size: 18px;
+    }
+    
+    .right-part {
+      font-size: 50px;
+    }
+  }
+</style>
+    </style>
+  </head>
+  <body>
+    <div class="main-header">
+      <div class="left-part">
+        <div class="isoko">ISOKO</div>
+        <div class="online">ONLINE</div>
+        <div class="market">MARKET</div>
+      </div>
+      <div class="right-part">BuySellorRent.com</div>
+    </div>
+    <div class="container mt-5">
+      <h1>Job Applications Overview</h1>
+      <ul class="nav nav-tabs" id="myTab" role="tablist">
+        <li class="nav-item">
+          <a
+            class="nav-link active"
+            id="waiting-tab"
+            data-toggle="tab"
+            href="#waiting"
+            role="tab"
+            aria-controls="waiting"
+            aria-selected="true"
+            >Waiting to be Interviewed</a
+          >
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            id="interviewed-tab"
+            data-toggle="tab"
+            href="#interviewed"
+            role="tab"
+            aria-controls="interviewed"
+            aria-selected="false"
+            >Done Interview</a
+          >
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            id="trained-tab"
+            data-toggle="tab"
+            href="#trained"
+            role="tab"
+            aria-controls="trained"
+            aria-selected="false"
+            >Trained</a
+          >
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            id="hired-tab"
+            data-toggle="tab"
+            href="#hired"
+            role="tab"
+            aria-controls="hired"
+            aria-selected="false"
+            >Hired</a
+          >
+        </li>
+        <li class="nav-item">
+          <a
+            class="nav-link"
+            id="waiting-tools-tab"
+            data-toggle="tab"
+            href="#waiting-tools"
+            role="tab"
+            aria-controls="waiting-tools"
+            aria-selected="false"
+            >Waiting for Tools</a
+          >
+        </li>
+      </ul>
+      <div class="tab-content" id="myTabContent">
+        <div
+          class="tab-pane fade show active"
+          id="waiting"
+          role="tabpanel"
+          aria-labelledby="waiting-tab"
+        >
+          <!-- Waiting to be interviewed content -->
+        </div>
+        <div
+          class="tab-pane fade"
+          id="interviewed"
+          role="tabpanel"
+          aria-labelledby="interviewed-tab"
+        >
+          <!-- Done interview content -->
+        </div>
+
+        <div
+          class="tab-pane fade"
+          id="trained"
+          role="tabpanel"
+          aria-labelledby="trained-tab"
+        >
+          <!-- Trained content -->
+        </div>
+        <div
+          class="tab-pane fade"
+          id="hired"
+          role="tabpanel"
+          aria-labelledby="hired-tab"
+        >
+          <!-- hired content -->
+        </div>
+        <div
+          class="tab-pane fade"
+          id="waiting-tools"
+          role="tabpanel"
+          aria-labelledby="waiting-tools-tab"
+        >
+          <!-- Waiting for tools content -->
+        </div>
+      </div>
+    </div>
+    <script>
+      $(document).ready(function () {
+        function loadApplications(tab) {
+          $.ajax({
+            url: "fetch_applications.php",
+            type: "GET",
+            data: { status: tab },
+            success: function (response) {
+              $("#" + tab).html(response);
+            },
+          });
+        }
+
+        $(".nav-link").click(function (event) {
+          event.preventDefault();
+          var status = $(this).attr("id").replace("-tab", "");
+          $("#myTab .nav-link").removeClass("active");
+          $(this).addClass("active");
+          $(".tab-pane").removeClass("show active");
+          $("#" + status).addClass("show active");
+          loadApplications(status);
+        });
+
+        // Load initial data
+        loadApplications("waiting");
+      });
+    </script>
+
+    <!-- jQuery library -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <!-- Bootstrap Bundle (includes Popper) -->
+    <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.5.2/js/bootstrap.bundle.min.js"></script>
+  </body>
+</html>
